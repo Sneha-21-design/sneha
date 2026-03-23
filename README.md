@@ -1,0 +1,2 @@
+# sneha
+basic practicals
